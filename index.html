@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Weslley Schunemann — Engenheiro de Dados</title>
+<meta name="description" content="Portfólio de Weslley Schunemann, Engenheiro de Dados. Python, PySpark, Databricks e AWS, com foco no setor financeiro e bancário.">
+<style>
+  :root {
+    --bg: #0f172a;
+    --bg-soft: #1e293b;
+    --card: #ffffff;
+    --text: #1e293b;
+    --muted: #64748b;
+    --accent: #2563eb;
+    --accent-dark: #1d4ed8;
+    --line: #e2e8f0;
+    --green: #16a34a;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    color: var(--text);
+    background: #f8fafc;
+    line-height: 1.6;
+  }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  header.hero {
+    background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%);
+    color: #fff;
+    padding: 72px 24px 64px;
+    text-align: center;
+  }
+  header.hero h1 { font-size: 2.5rem; line-height: 1.2; margin-bottom: 8px; }
+  header.hero .role { font-size: 1.25rem; color: #bfdbfe; margin-bottom: 16px; }
+  header.hero .meta { color: #cbd5e1; font-size: 1rem; }
+  header.hero .links { margin-top: 24px; }
+  header.hero .links a {
+    display: inline-block;
+    margin: 4px 6px;
+    padding: 10px 20px;
+    border-radius: 999px;
+    background: #fff;
+    color: var(--accent-dark);
+    font-weight: 600;
+  }
+  header.hero .links a.ghost {
+    background: transparent;
+    color: #fff;
+    border: 1px solid rgba(255,255,255,.6);
+  }
+  main { max-width: 920px; margin: 0 auto; padding: 48px 24px 64px; }
+  section { margin-bottom: 56px; }
+  h2 {
+    font-size: 1.6rem;
+    margin-bottom: 16px;
+    padding-bottom: 8px;
+    border-bottom: 2px solid var(--line);
+  }
+  p { margin-bottom: 12px; }
+  .tags { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; }
+  .tags li {
+    background: #e0e7ff;
+    color: #3730a3;
+    padding: 6px 14px;
+    border-radius: 999px;
+    font-size: .9rem;
+    font-weight: 600;
+  }
+  .job { margin-bottom: 24px; }
+  .job h3 { font-size: 1.1rem; }
+  .job .company { font-weight: 600; color: var(--accent-dark); }
+  .job .period { color: var(--muted); font-size: .95rem; margin-bottom: 4px; }
+  .card {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 24px;
+    box-shadow: 0 2px 8px rgba(15,23,42,.06);
+  }
+  .card h3 { font-size: 1.25rem; margin-bottom: 8px; }
+  .metrics {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 12px;
+    margin: 20px 0;
+  }
+  .metric {
+    background: #eff6ff;
+    border: 1px solid #bfdbfe;
+    border-radius: 10px;
+    padding: 14px;
+    text-align: center;
+  }
+  .metric .value { font-size: 1.35rem; font-weight: 700; color: var(--accent-dark); }
+  .metric .label { font-size: .85rem; color: var(--muted); }
+  .btn {
+    display: inline-block;
+    margin: 4px 8px 4px 0;
+    padding: 10px 20px;
+    border-radius: 8px;
+    background: var(--accent);
+    color: #fff;
+    font-weight: 600;
+  }
+  .btn:hover { background: var(--accent-dark); text-decoration: none; }
+  .btn.secondary { background: #fff; color: var(--accent-dark); border: 1px solid var(--accent); }
+  .projects { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; }
+  .project {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 20px;
+  }
+  .project h3 { font-size: 1.05rem; margin-bottom: 6px; }
+  .project p { color: var(--muted); font-size: .95rem; margin-bottom: 12px; }
+  .contact-list { list-style: none; }
+  .contact-list li { margin-bottom: 8px; font-size: 1.05rem; }
+  footer {
+    text-align: center;
+    color: var(--muted);
+    font-size: .9rem;
+    padding: 24px;
+    border-top: 1px solid var(--line);
+  }
+  @media (max-width: 600px) {
+    header.hero h1 { font-size: 1.9rem; }
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <h1>Weslley Schunemann</h1>
+  <p class="role">Engenheiro de Dados &middot; Python, PySpark &amp; AWS</p>
+  <p class="meta">Osasco, SP &middot; Setor financeiro e bancário &middot; Risco de crédito</p>
+  <div class="links">
+    <a href="https://www.linkedin.com/in/weslley-schunemann-a55a47158">LinkedIn</a>
+    <a class="ghost" href="https://github.com/schusmeicer">GitHub</a>
+    <a class="ghost" href="mailto:weslleyschunemann@gmail.com">E-mail</a>
+  </div>
+</header>
+
+<main>
+
+  <section id="sobre">
+    <h2>Sobre</h2>
+    <p>Profissional de dados com graduação em Ciência da Computação e MBA em Data Science e Analytics pela USP/Esalq. Minha atuação combina análise técnica com engenharia de dados, com foco em construir infraestruturas robustas para inteligência de negócio, especialmente no setor financeiro e bancário.</p>
+    <p>Atualmente trabalho com modernização de dados, migrando processos para arquiteturas escaláveis em nuvem, e tenho forte interesse na intersecção entre risco de crédito e modelagem preditiva.</p>
+  </section>
+
+  <section id="stack">
+    <h2>Stack &amp; Tecnologias</h2>
+    <ul class="tags">
+      <li>Python</li>
+      <li>PySpark</li>
+      <li>Databricks</li>
+      <li>AWS Glue</li>
+      <li>AWS Athena</li>
+      <li>Amazon S3</li>
+      <li>SQL avançado</li>
+      <li>Git</li>
+      <li>Streaming</li>
+      <li>CDC</li>
+      <li>Machine Learning</li>
+      <li>Scikit-learn</li>
+      <li>Pandas</li>
+    </ul>
+  </section>
+
+  <section id="experiencia">
+    <h2>Experiência</h2>
+
+    <div class="job">
+      <h3>Engenheiro de Dados</h3>
+      <p class="company">BMP</p>
+      <p class="period">Dezembro de 2026 &mdash; atual</p>
+    </div>
+
+    <div class="job">
+      <h3>Cientista de Dados</h3>
+      <p class="company">Bradesco</p>
+      <p class="period">Abril de 2026 &mdash; Dezembro de 2026 &middot; Osasco, SP</p>
+    </div>
+
+    <div class="job">
+      <h3>Analista de Dados Pleno</h3>
+      <p class="company">BMP</p>
+      <p class="period">Junho de 2024 &mdash; Março de 2026</p>
+      <p>Desenvolvimento de pipelines de dados robustos utilizando PySpark e Databricks na AWS. Implementação de CDC e streaming de dados bancários, construção de dashboards executivos, implementação de infraestrutura de dados e relatórios.</p>
+    </div>
+
+    <div class="job">
+      <h3>Analista de Dados Pleno</h3>
+      <p class="company">Alloha Fibra</p>
+      <p class="period">Fevereiro de 2024 &mdash; Junho de 2024</p>
+    </div>
+
+    <div class="job">
+      <h3>Analista de Dados Júnior</h3>
+      <p class="company">Banco BBC Digital</p>
+      <p class="period">Agosto de 2022 &mdash; Fevereiro de 2024</p>
+    </div>
+  </section>
+
+  <section id="projeto-destaque">
+    <h2>Projeto em destaque</h2>
+    <div class="card">
+      <h3>Previsão de Produtividade de Soja &mdash; Mato Grosso</h3>
+      <p>Previsão de produtividade de soja no Mato Grosso via Google Earth Engine (MODIS/CHIRPS/ERA5/MapBiomas), IBGE PAM e modelo híbrido Out-of-Time, com dashboard interativo em Streamlit. Projeto desenvolvido com Antigravity.</p>
+      <div class="metrics">
+        <div class="metric">
+          <div class="value">7,89%</div>
+          <div class="label">WMAPE Out-of-Time</div>
+        </div>
+        <div class="metric">
+          <div class="value">3.916 kg/ha</div>
+          <div class="label">Rendimento real</div>
+        </div>
+        <div class="metric">
+          <div class="value">3.639 kg/ha</div>
+          <div class="label">Rendimento previsto</div>
+        </div>
+        <div class="metric">
+          <div class="value">49,18 Mi t</div>
+          <div class="label">Produção total</div>
+        </div>
+      </div>
+      <p><strong>Modelo:</strong> Híbrido XGBoost &middot; <strong>Safra:</strong> 2025/2026</p>
+      <a class="btn" href="https://safra-mt-forecast-htbu2k2kmv5fbfc7x948hs.streamlit.app/">Ver o aplicativo</a>
+      <a class="btn secondary" href="https://github.com/schusmeicer/safra-mt-forecast">Ver o código no GitHub</a>
+    </div>
+  </section>
+
+  <section id="projetos">
+    <h2>Outros projetos</h2>
+    <div class="projects">
+      <div class="project">
+        <h3>Análise de imagens de satélite &mdash; safra</h3>
+        <p>Projeto de TCC de pós-graduação: análise de imagens de satélite aplicada à safra.</p>
+        <a href="https://github.com/schusmeicer/projeto-tcc-pos-analise-de-imagens-de-satelite-safra">Ver no GitHub &rarr;</a>
+      </div>
+      <div class="project">
+        <h3>CRM &mdash; Jornada de dados</h3>
+        <p>Projeto de dados relacionado a CRM e jornada do cliente.</p>
+        <a href="https://github.com/schusmeicer/crm_jornada_dados">Ver no GitHub &rarr;</a>
+      </div>
+      <div class="project">
+        <h3>Kaggle &mdash; Urban Noise</h3>
+        <p>Projeto Kaggle sobre ruído urbano.</p>
+        <a href="https://github.com/schusmeicer/kagle_urban_noise">Ver no GitHub &rarr;</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="formacao">
+    <h2>Formação</h2>
+    <div class="job">
+      <h3>MBA em Data Science e Analytics</h3>
+      <p class="company">USP/Esalq</p>
+    </div>
+    <div class="job">
+      <h3>Graduação em Ciência da Computação</h3>
+      <p class="company">Impacta Tecnologia</p>
+      <p class="period">2020 &mdash; 2024</p>
+    </div>
+  </section>
+
+  <section id="contato">
+    <h2>Contato</h2>
+    <ul class="contact-list">
+      <li>LinkedIn: <a href="https://www.linkedin.com/in/weslley-schunemann-a55a47158">linkedin.com/in/weslley-schunemann-a55a47158</a></li>
+      <li>GitHub: <a href="https://github.com/schusmeicer">github.com/schusmeicer</a></li>
+      <li>E-mail: <a href="mailto:weslleyschunemann@gmail.com">weslleyschunemann@gmail.com</a></li>
+    </ul>
+  </section>
+
+</main>
+
+<footer>
+  &copy; 2026 Weslley Schunemann &middot; Osasco, SP
+</footer>
+
+</body>
+</html>
